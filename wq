@@ -1,0 +1,125 @@
+[33mcommit 7b482d9b485dce5e850f54e825881000a10c76b0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:40:31 2026 +0200
+
+    merge - 3
+
+[33mcommit 0320f3b30776484812279c8b4a25502e106a8e7a[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:38:52 2026 +0200
+
+    merge - 1
+
+[33mcommit 24a2769adb3cc4b287cb3b560c699d3388da1267[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:34:17 2026 +0200
+
+    commit - 3
+
+[33mcommit a91ad419fa3cb44a03e1650a3af11763d7bd0e07[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:31:44 2026 +0200
+
+    commit - 1
+
+[33mcommit 445867ae86be4f68af6c6fb8202a4fc23ddceaf8[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:17:01 2026 +0200
+
+    new change
+
+[33mcommit ac3fe8e989ee550dacf107cca88cd31512fd7269[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:36:00 2026 +0200
+
+    commit - 4
+
+[33mcommit 6bb8c294c5632bce840cf44452aa5158419b3f33[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:33:16 2026 +0200
+
+    commit - 2
+
+[33mcommit 65c190628842ff618a3f41278942f8dfec4972a0[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:27:01 2026 +0200
+
+    test rebase
+
+[33mcommit 4c33b87d1cf1fb5a89c44d0579cc97a201003945[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:24:50 2026 +0200
+
+    Added new line New change
+
+[33mcommit 8764776bcc443276ffd0546a5d075ce1cb31f0b9[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:18:25 2026 +0200
+
+    added new line new change
+
+[33mcommit 25172f6ad7d4d0427635ba7e55f4ad6627aba2e8[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 05:14:44 2026 +0200
+
+    added new file
+
+[33mcommit 0930a196d87fd78c7502a4b1e50c197305362ac5[m[33m ([m[1;32mnewbranch[m[33m, [m[1;32mf3[m[33m, [m[1;32mf2[m[33m, [m[1;32mf1[m[33m)[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 02:06:55 2026 +0200
+
+    Revert "перший коміт пупупу"
+    
+    This reverts commit 4c7a83c20b2045f4e8903dfd167c8375158356f2.
+
+[33mcommit f0134509a2479d017b49a76944800ec1670351b9[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 02:03:45 2026 +0200
+
+    Reapply "wrong change"
+    
+    This reverts commit 86002beb36b7b7a4f6af74dd37bf9af1fb56d2e4.
+
+[33mcommit 86002beb36b7b7a4f6af74dd37bf9af1fb56d2e4[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 02:01:48 2026 +0200
+
+    Revert "wrong change"
+    
+    This reverts commit ce25db5c08ec20bf1fb7596f8768ad8c01e84753.
+
+[33mcommit ce25db5c08ec20bf1fb7596f8768ad8c01e84753[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 02:01:33 2026 +0200
+
+    wrong change
+
+[33mcommit 4e43eb9e35c601cae07f37f4d8030fef51d3718f[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 01:42:17 2026 +0200
+
+    new commit
+
+[33mcommit e1da802c4de725ad3961cd1e1bf697dcd029287d[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 01:39:28 2026 +0200
+
+    new file
+
+[33mcommit a5181584da9d7ed5fe9019507ec2b4e4509a5186[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 01:36:10 2026 +0200
+
+    test status
+
+[33mcommit f4bdfde8e81825b0bba4720fab9a93c8e06ce68b[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 01:33:40 2026 +0200
+
+    другий коміт
+
+[33mcommit 4c7a83c20b2045f4e8903dfd167c8375158356f2[m
+Author: MarinaChipalina <zion8010@gmail.com>
+Date:   Mon Nov 30 01:30:06 2026 +0200
+
+    перший коміт пупупу
